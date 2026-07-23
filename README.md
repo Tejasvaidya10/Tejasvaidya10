@@ -1,6 +1,6 @@
 # Tejas Vaidya
  
-**AI/ML Engineer · M.S. Data Analytics @ Georgia State University**
+**AI/ML Engineer · M.S. Data Science & Analytics @ Georgia State University**
  
 I build production-grade LLM and machine learning systems. Currently a Graduate Research Assistant at **Truist Bank**, where I developed a RAG evaluation framework for an enterprise AI chatbot using AWS Bedrock and LLM-as-Judge methodology.
  
