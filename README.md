@@ -41,12 +41,12 @@ Open to **Data Science and AI/ML Engineering** full-time roles in the United Sta
 
 ## Tech I work with
 
-**LLMs & GenAI:** RAG pipelines, AWS Bedrock, Claude API, LLM-as-Judge evaluation, embeddings, FAISS
-**ML & Deep Learning:** PyTorch, TensorFlow, scikit-learn, XGBoost, SHAP, ensemble methods, GAMs
-**MLOps & Governance:** MLflow, OPA/Rego, GitHub Actions (CI/CD), Docker, Azure ML, drift monitoring (PSI/KS)
-**Data & Backend:** Python (pandas, NumPy), SQL (MySQL, PostgreSQL), FastAPI, R, uv
-**Cloud:** AWS, Azure, Oracle Cloud
-**Viz:** Tableau, Power BI, matplotlib, Plotly
+- **LLMs & GenAI:** RAG pipelines, AWS Bedrock, Claude API, LLM-as-Judge evaluation, embeddings, FAISS
+- **ML & Deep Learning:** PyTorch, TensorFlow, scikit-learn, XGBoost, SHAP, ensemble methods, GAMs
+- **MLOps & Governance:** MLflow, OPA/Rego, GitHub Actions (CI/CD), Docker, Azure ML, drift monitoring (PSI/KS)
+- **Data & Backend:** Python (pandas, NumPy), SQL (MySQL, PostgreSQL), FastAPI, R, uv
+- **Cloud:** AWS, Azure, Oracle Cloud
+- **Viz:** Tableau, Power BI, matplotlib, Plotly
 
 ---
 
